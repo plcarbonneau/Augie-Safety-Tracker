@@ -1,0 +1,15 @@
+[
+  {
+    "id": "e75e33de2103a17b62dfa8a306c21c849",
+    "date": "2026-12-01",
+    "rawDateStr": "Tuesday, December 1",
+    "time": "12:38 AM",
+    "type": "Medical response",
+    "rawLocation": "Midco Arena",
+    "locationName": "Midco Arena",
+    "address": "",
+    "category": "Medical Response",
+    "description": "CSO responded to medical request. An incident report was completed.",
+    "isNothingToReport": false
+  }
+]
