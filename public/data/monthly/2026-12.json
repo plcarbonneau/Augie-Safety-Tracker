@@ -11,5 +11,44 @@
     "category": "Medical Response",
     "description": "CSO responded to medical request. An incident report was completed.",
     "isNothingToReport": false
+  },
+  {
+    "id": "eb286812c821117e03924e48cae5174d4",
+    "date": "2026-12-01",
+    "rawDateStr": "Tuesday, December 1",
+    "time": "8:30 AM",
+    "type": "CSO and Student affairs conducted a welfare check on student",
+    "rawLocation": "Stavig Hall (2008 S Walts Ave)",
+    "locationName": "Stavig Hall",
+    "address": "2008 S Walts Ave",
+    "category": "Welfare & Well-being",
+    "description": "An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e296777e0e0a1027b3ad1ed4dd63d2b08",
+    "date": "2026-12-01",
+    "rawDateStr": "Tuesday, December 1",
+    "time": "7:46 PM",
+    "type": "Medical response",
+    "rawLocation": "Fryxell Humanities Center (2120 S Grange Ave)",
+    "locationName": "Fryxell Humanities Center",
+    "address": "2120 S Grange Ave",
+    "category": "Medical Response",
+    "description": "CSO and ambulance responded to medical request. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e34b5bfe678b8ec609602425eec96e1bf",
+    "date": "2026-12-01",
+    "rawDateStr": "Tuesday, December 1",
+    "time": "9:00 PM",
+    "type": "Theft/missing scooter",
+    "rawLocation": "Elmen Center (2505 S Grange Ave)",
+    "locationName": "Elmen Center",
+    "address": "2505 S Grange Ave",
+    "category": "Theft & Property Damage",
+    "description": "CSO investigated missing property. An incident report was completed.",
+    "isNothingToReport": false
   }
 ]
