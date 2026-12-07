@@ -44,6 +44,71 @@ export function getCategory(text: string): IncidentCategory {
 
 export const FALLBACK_INCIDENTS: any[] = [
   {
+    "id": "ef6e3870fb32f93a4629bcd448f2c8399",
+    "date": "2026-12-06",
+    "rawDateStr": "Sunday, December 6",
+    "time": "2:01 AM",
+    "type": "Medical emergency",
+    "rawLocation": "Viking Oasis",
+    "locationName": "Viking Oasis",
+    "address": "",
+    "category": "Welfare & Well-being",
+    "description": "CSO, Ambulance, SFPD and Student affairs conducted a welfare check on student. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e34761ac8a8a4cc2708334b68c42ce4d9",
+    "date": "2026-12-06",
+    "rawDateStr": "Sunday, December 6",
+    "time": "4:50 PM",
+    "type": "Suspicious subject/Trespass",
+    "rawLocation": "Global Education House (2001 S Norton Ave)",
+    "locationName": "Global Education House",
+    "address": "2001 S Norton Ave",
+    "category": "Disorderly & Suspicious",
+    "description": "CSO investigated and removed subject in area. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "efabec9788cc97c7174b327e26267c00a",
+    "date": "2026-12-05",
+    "rawDateStr": "Saturday, December 5",
+    "time": "6:40 PM",
+    "type": "Hockey Arena Medical emergency",
+    "rawLocation": "Midco",
+    "locationName": "Midco",
+    "address": "",
+    "category": "Medical Response",
+    "description": "CSO and Medic checked on spectator. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "eb3457b07ac839891a21e7bff06bc2660",
+    "date": "2026-12-05",
+    "rawDateStr": "Saturday, December 5",
+    "time": "7:05 PM",
+    "type": "Hockey Arena Medical emergency",
+    "rawLocation": "Midco",
+    "locationName": "Midco",
+    "address": "",
+    "category": "Medical Response",
+    "description": "CSO and Medic checked on spectator. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e0d7ebd3ed34f35a5932d8e12e1de760c",
+    "date": "2026-12-05",
+    "rawDateStr": "Saturday, December 5",
+    "time": "11:59 PM",
+    "type": "",
+    "rawLocation": "Foundation Heights (1910 S Grange Ave)",
+    "locationName": "Foundation Heights",
+    "address": "1910 S Grange Ave",
+    "category": "Disorderly & Suspicious",
+    "description": "Noise complaint. CSO responded to noise complaint. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
     "id": "ef42e18a8cced7b7854aedc0ff7222ec4",
     "date": "2026-12-04",
     "rawDateStr": "Friday, December 4",
@@ -67,6 +132,19 @@ export const FALLBACK_INCIDENTS: any[] = [
     "address": "2008 S Walts Ave",
     "category": "Fire & Safety",
     "description": "CSO and SFFR responded to fire alarm. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e84ca470a3c6e14ff29834b29b05d4769",
+    "date": "2026-12-04",
+    "rawDateStr": "Friday, December 4",
+    "time": "2:25 PM",
+    "type": "Medical emergency",
+    "rawLocation": "Foundation Heights (1910 S Grange Ave)",
+    "locationName": "Foundation Heights",
+    "address": "1910 S Grange Ave",
+    "category": "Welfare & Well-being",
+    "description": "CSO, Ambulance, SFFR, SFPD and Student affairs conducted a welfare check on student. An incident report was completed.",
     "isNothingToReport": false
   },
   {
