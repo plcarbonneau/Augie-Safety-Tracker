@@ -1,5 +1,31 @@
 [
   {
+    "id": "ee9a9e548c2ad364c1ce709fa6c56c1ec",
+    "date": "2026-12-07",
+    "rawDateStr": "Monday, December 7",
+    "time": "2:06 PM",
+    "type": "Theft",
+    "rawLocation": "Wagoner Hall Lot (2300 S Grange Ave)",
+    "locationName": "Wagoner Hall Lot",
+    "address": "2300 S Grange Ave",
+    "category": "Theft & Property Damage",
+    "description": "CSO investigated theft from vehicle. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "eba9e45581304bd7673950c5b453b1140",
+    "date": "2026-12-07",
+    "rawDateStr": "Monday, December 7",
+    "time": "7:09",
+    "type": "Broken glass",
+    "rawLocation": "Foundation Heights (1910 S Grange Ave)",
+    "locationName": "Foundation Heights",
+    "address": "1910 S Grange Ave",
+    "category": "Other Assistance",
+    "description": "CSO investigated glass in lot. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
     "id": "ef6e3870fb32f93a4629bcd448f2c8399",
     "date": "2026-12-06",
     "rawDateStr": "Sunday, December 6",
