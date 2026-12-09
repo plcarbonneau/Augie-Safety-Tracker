@@ -1,5 +1,44 @@
 [
   {
+    "id": "ebb0a6486adccd4bfa186c611a6290cf9",
+    "date": "2026-12-09",
+    "rawDateStr": "Wednesday, December 9",
+    "time": "1:14 AM",
+    "type": "Fire safety violation",
+    "rawLocation": "Tuve Hall (2016 S Menlo Ave)",
+    "locationName": "Tuve Hall",
+    "address": "2016 S Menlo Ave",
+    "category": "Fire & Safety",
+    "description": "CSO investigated smoke smell in dorm. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "ed35922983a6ba9556ddd067b985015dc",
+    "date": "2026-12-09",
+    "rawDateStr": "Wednesday, December 9",
+    "time": "2:40 AM",
+    "type": "Lost Cat",
+    "rawLocation": "Fryxell Humanities Center (2120 S Grange Ave)",
+    "locationName": "Fryxell Humanities Center",
+    "address": "2120 S Grange Ave",
+    "category": "Other Assistance",
+    "description": "CSO and Animal control apprehended lost cat. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "ea7ea71a4e7bf05d3cd98ebda8ed51656",
+    "date": "2026-12-08",
+    "rawDateStr": "Tuesday, December 8",
+    "time": "11:19 AM",
+    "type": "Fire safety violation",
+    "rawLocation": "Tuve Hall (2016 S Menlo Ave)",
+    "locationName": "Tuve Hall",
+    "address": "2016 S Menlo Ave",
+    "category": "Fire & Safety",
+    "description": "CSO investigated smoke smell in dorm. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
     "id": "ee9a9e548c2ad364c1ce709fa6c56c1ec",
     "date": "2026-12-07",
     "rawDateStr": "Monday, December 7",
