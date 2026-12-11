@@ -44,6 +44,19 @@ export function getCategory(text: string): IncidentCategory {
 
 export const FALLBACK_INCIDENTS: any[] = [
   {
+    "id": "e5bbec57769f17ce3b5ccfb58b8f73feb",
+    "date": "2026-12-10",
+    "rawDateStr": "Thursday, December 10",
+    "time": "",
+    "type": "Nothing to report",
+    "rawLocation": "Campus-wide",
+    "locationName": "Campus-wide",
+    "address": "",
+    "category": "Nothing to Report",
+    "description": "Nothing to report.",
+    "isNothingToReport": true
+  },
+  {
     "id": "ebb0a6486adccd4bfa186c611a6290cf9",
     "date": "2026-12-09",
     "rawDateStr": "Wednesday, December 9",
