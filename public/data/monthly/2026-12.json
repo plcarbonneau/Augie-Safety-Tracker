@@ -1,5 +1,44 @@
 [
   {
+    "id": "ef3fa33bd75b5daa4f70ab587af7d1a97",
+    "date": "2026-12-13",
+    "rawDateStr": "Sunday, December 13",
+    "time": "",
+    "type": "Nothing to report",
+    "rawLocation": "Campus-wide",
+    "locationName": "Campus-wide",
+    "address": "",
+    "category": "Nothing to Report",
+    "description": "Nothing to report.",
+    "isNothingToReport": true
+  },
+  {
+    "id": "e3f3902221062337d8668a796e8043272",
+    "date": "2026-12-12",
+    "rawDateStr": "Saturday, December 12",
+    "time": "10:44 PM",
+    "type": "Code of Conduct",
+    "rawLocation": "Stavig Hall (2008 S Walts Ave)",
+    "locationName": "Stavig Hall",
+    "address": "2008 S Walts Ave",
+    "category": "Disorderly & Suspicious",
+    "description": "CSO investigated issue in dorm. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "ef69766f159b0bce85e5435042c609bae",
+    "date": "2026-12-11",
+    "rawDateStr": "Friday, December 11",
+    "time": "4:24 PM",
+    "type": "Stolen laundry",
+    "rawLocation": "Stavig Hall (2008 S Walts Ave)",
+    "locationName": "Stavig Hall",
+    "address": "2008 S Walts Ave",
+    "category": "Theft & Property Damage",
+    "description": "CSO investigated stolen laundry. An incident report was complete.",
+    "isNothingToReport": false
+  },
+  {
     "id": "e5bbec57769f17ce3b5ccfb58b8f73feb",
     "date": "2026-12-10",
     "rawDateStr": "Thursday, December 10",
