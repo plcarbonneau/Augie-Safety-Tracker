@@ -44,6 +44,19 @@ export function getCategory(text: string): IncidentCategory {
 
 export const FALLBACK_INCIDENTS: any[] = [
   {
+    "id": "e287ffe373630cf0e0b61f5ac3399d3fb",
+    "date": "2026-12-14",
+    "rawDateStr": "Monday, December 14",
+    "time": "12:00 AM",
+    "type": "Theft",
+    "rawLocation": "Fryxell Humanities Center (2120 S Grange Ave)",
+    "locationName": "Fryxell Humanities Center",
+    "address": "2120 S Grange Ave",
+    "category": "Theft & Property Damage",
+    "description": "CSO investigated missing items. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
     "id": "ef3fa33bd75b5daa4f70ab587af7d1a97",
     "date": "2026-12-13",
     "rawDateStr": "Sunday, December 13",
