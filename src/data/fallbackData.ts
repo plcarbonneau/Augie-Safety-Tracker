@@ -44,6 +44,58 @@ export function getCategory(text: string): IncidentCategory {
 
 export const FALLBACK_INCIDENTS: any[] = [
   {
+    "id": "e4ccf8fe7f7f5b57d7ca729507f49af76",
+    "date": "2026-12-18",
+    "rawDateStr": "Friday, December 18",
+    "time": "",
+    "type": "Nothing to report",
+    "rawLocation": "Campus-wide",
+    "locationName": "Campus-wide",
+    "address": "",
+    "category": "Nothing to Report",
+    "description": "Nothing to report.",
+    "isNothingToReport": true
+  },
+  {
+    "id": "ea162c538acc513efc26d62f9e1e3d68c",
+    "date": "2026-12-17",
+    "rawDateStr": "Thursday, December 17",
+    "time": "1:26 AM",
+    "type": "Vandalism",
+    "rawLocation": "Stavig Hall (2008 S Walts Ave)",
+    "locationName": "Stavig Hall",
+    "address": "2008 S Walts Ave",
+    "category": "Theft & Property Damage",
+    "description": "CSO investated vandalism at dorm. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e09d9ad71fa4493a55bf09da074886e89",
+    "date": "2026-12-16",
+    "rawDateStr": "Wednesday, December 16",
+    "time": "2:00 PM",
+    "type": "Theft",
+    "rawLocation": "Tuve Hall (2016 S Menlo Ave)",
+    "locationName": "Tuve Hall",
+    "address": "2016 S Menlo Ave",
+    "category": "Theft & Property Damage",
+    "description": "CSO investigated theft. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e01481a05eeb7a805833e3098b671bd11",
+    "date": "2026-12-16",
+    "rawDateStr": "Wednesday, December 16",
+    "time": "10:44pm",
+    "type": "",
+    "rawLocation": "PM Foundation Heights (1910 S Grange Ave)",
+    "locationName": "PM Foundation Heights",
+    "address": "1910 S Grange Ave",
+    "category": "Welfare & Well-being",
+    "description": "Wellbeing Check. CSO investigated wellbeing check. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
     "id": "e01d671549462d518352ab2d3f0b50c89",
     "date": "2026-12-15",
     "rawDateStr": "Tuesday, December 15",
