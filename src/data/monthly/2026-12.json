@@ -1,8 +1,21 @@
 [
   {
-    "id": "e4ccf8fe7f7f5b57d7ca729507f49af76",
-    "date": "2026-12-18",
-    "rawDateStr": "Friday, December 18",
+    "id": "e2b08eaf338450e8b81b48ff36f67f805",
+    "date": "2026-12-20",
+    "rawDateStr": "Sunday, December 20",
+    "time": "8:00 AM",
+    "type": "Disorderly Conduct",
+    "rawLocation": "Granskou Hall (2009 S Prairie Ave)",
+    "locationName": "Granskou Hall",
+    "address": "2009 S Prairie Ave",
+    "category": "Disorderly & Suspicious",
+    "description": "CSO investigated student conduct. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e344f22c567eea390589a7fe7ae8f4e8d",
+    "date": "2026-12-19",
+    "rawDateStr": "Saturday, December 19",
     "time": "",
     "type": "Nothing to report",
     "rawLocation": "Campus-wide",
@@ -11,6 +24,19 @@
     "category": "Nothing to Report",
     "description": "Nothing to report.",
     "isNothingToReport": true
+  },
+  {
+    "id": "e4ccf8fe7f7f5b57d7ca729507f49af76",
+    "date": "2026-12-18",
+    "rawDateStr": "Friday, December 18",
+    "time": "10:10 PM",
+    "type": "Tow",
+    "rawLocation": "Bergsaker Hall (1110 W 33rd St)",
+    "locationName": "Bergsaker Hall",
+    "address": "1110 W 33rd St",
+    "category": "Traffic & Parking",
+    "description": "Towed vehicle multiple violator. An incident report was completed.",
+    "isNothingToReport": false
   },
   {
     "id": "ea162c538acc513efc26d62f9e1e3d68c",
@@ -22,7 +48,7 @@
     "locationName": "Stavig Hall",
     "address": "2008 S Walts Ave",
     "category": "Theft & Property Damage",
-    "description": "CSO investated vandalism at dorm. An incident report was completed.",
+    "description": "CSO invested vandalism at dorm. An incident report was completed.",
     "isNothingToReport": false
   },
   {
