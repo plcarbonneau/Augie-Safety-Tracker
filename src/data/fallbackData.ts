@@ -44,6 +44,32 @@ export function getCategory(text: string): IncidentCategory {
 
 export const FALLBACK_INCIDENTS: any[] = [
   {
+    "id": "e5d3193cfb899db488cbabb8dc62ecbed",
+    "date": "2026-12-21",
+    "rawDateStr": "Monday, December 21",
+    "time": "10:20 AM",
+    "type": "Wellbeing Check",
+    "rawLocation": "Granskou Hall (2009 S Prairie Ave)",
+    "locationName": "Granskou Hall",
+    "address": "2009 S Prairie Ave",
+    "category": "Welfare & Well-being",
+    "description": "CSO investigated wellbeing check. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e5dadd99ad6dc23e97ea67d1307aa32d0",
+    "date": "2026-12-21",
+    "rawDateStr": "Monday, December 21",
+    "time": "5:10 PM",
+    "type": "sidewalk",
+    "rawLocation": "Summit Ave",
+    "locationName": "Summit Ave",
+    "address": "",
+    "category": "Medical Response",
+    "description": "Medical response. CSO assisted subjects after fall. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
     "id": "e2b08eaf338450e8b81b48ff36f67f805",
     "date": "2026-12-20",
     "rawDateStr": "Sunday, December 20",
