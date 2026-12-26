@@ -44,6 +44,58 @@ export function getCategory(text: string): IncidentCategory {
 
 export const FALLBACK_INCIDENTS: any[] = [
   {
+    "id": "ef4bc53cbdc7c534ac437eef38b66afcc",
+    "date": "2026-12-25",
+    "rawDateStr": "Friday, December 25",
+    "time": "",
+    "type": "Nothing to report",
+    "rawLocation": "Campus-wide",
+    "locationName": "Campus-wide",
+    "address": "",
+    "category": "Nothing to Report",
+    "description": "Nothing to report.",
+    "isNothingToReport": true
+  },
+  {
+    "id": "e33595f6de61274339fe983eb27f63a88",
+    "date": "2026-12-24",
+    "rawDateStr": "Thursday, December 24",
+    "time": "",
+    "type": "Nothing to report",
+    "rawLocation": "Campus-wide",
+    "locationName": "Campus-wide",
+    "address": "",
+    "category": "Nothing to Report",
+    "description": "Nothing to report.",
+    "isNothingToReport": true
+  },
+  {
+    "id": "ea6cebef2acd29295084296c2b300c687",
+    "date": "2026-12-23",
+    "rawDateStr": "Wednesday, December 23",
+    "time": "",
+    "type": "Nothing to report",
+    "rawLocation": "Campus-wide",
+    "locationName": "Campus-wide",
+    "address": "",
+    "category": "Nothing to Report",
+    "description": "Nothing to report.",
+    "isNothingToReport": true
+  },
+  {
+    "id": "ea222cf3086f2c978156563f5d2caa731",
+    "date": "2026-12-22",
+    "rawDateStr": "Tuesday, December 22",
+    "time": "1:47 PM",
+    "type": "Abandoned property",
+    "rawLocation": "Off Campus (2415 S Norton Ave)",
+    "locationName": "Off Campus",
+    "address": "2415 S Norton Ave",
+    "category": "Theft & Property Damage",
+    "description": "CSO and SFPD investigated subject on property. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
     "id": "e5d3193cfb899db488cbabb8dc62ecbed",
     "date": "2026-12-21",
     "rawDateStr": "Monday, December 21",
