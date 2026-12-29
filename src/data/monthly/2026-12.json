@@ -1,8 +1,21 @@
 [
   {
-    "id": "ef4bc53cbdc7c534ac437eef38b66afcc",
-    "date": "2026-12-25",
-    "rawDateStr": "Friday, December 25",
+    "id": "e76a83e5841a8183e7d445cef57719653",
+    "date": "2026-12-27",
+    "rawDateStr": "Sunday, December 27",
+    "time": "1:10 AM",
+    "type": "Damage to property",
+    "rawLocation": "Wagoner Hall (2300 S Grange Ave)",
+    "locationName": "Wagoner Hall",
+    "address": "2300 S Grange Ave",
+    "category": "Theft & Property Damage",
+    "description": "CSC found issue in building and contacted maintenance. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e69c10416f07e15633405403eb24fbcad",
+    "date": "2026-12-26",
+    "rawDateStr": "Saturday, December 26",
     "time": "",
     "type": "Nothing to report",
     "rawLocation": "Campus-wide",
@@ -11,6 +24,19 @@
     "category": "Nothing to Report",
     "description": "Nothing to report.",
     "isNothingToReport": true
+  },
+  {
+    "id": "ef4bc53cbdc7c534ac437eef38b66afcc",
+    "date": "2026-12-25",
+    "rawDateStr": "Friday, December 25",
+    "time": "5:29 PM",
+    "type": "Damage to property",
+    "rawLocation": "East Hall Dorm (2001 S. Summit Ave)",
+    "locationName": "East Hall Dorm",
+    "address": "2001 S. Summit Ave",
+    "category": "Theft & Property Damage",
+    "description": "CSC found issue in building and contacted maintenance. An incident report was completed.",
+    "isNothingToReport": false
   },
   {
     "id": "e33595f6de61274339fe983eb27f63a88",

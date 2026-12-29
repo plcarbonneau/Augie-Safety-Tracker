@@ -3,7 +3,7 @@
     {
       "yearMonth": "2026-12",
       "label": "December 2026",
-      "count": 40
+      "count": 42
     },
     {
       "yearMonth": "2026-11",
@@ -36,6 +36,6 @@
       "count": 31
     }
   ],
-  "totalIncidents": 321,
-  "lastUpdated": "2026-12-28T14:57:22.317Z"
+  "totalIncidents": 323,
+  "lastUpdated": "2026-12-29T14:05:06.536Z"
 }
