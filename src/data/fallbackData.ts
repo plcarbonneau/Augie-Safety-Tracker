@@ -44,6 +44,45 @@ export function getCategory(text: string): IncidentCategory {
 
 export const FALLBACK_INCIDENTS: any[] = [
   {
+    "id": "e1803671aeff9d3f9e1f4b555a4044a02",
+    "date": "2026-12-29",
+    "rawDateStr": "Tuesday, December 29",
+    "time": "3:14 AM",
+    "type": "Traffic",
+    "rawLocation": "Wagoner Hall (2300 S Grange Ave)",
+    "locationName": "Wagoner Hall",
+    "address": "2300 S Grange Ave",
+    "category": "Traffic & Parking",
+    "description": "CSO checked on vehicle on campus. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e764916bfa85595a26e40590bd5553b19",
+    "date": "2026-12-28",
+    "rawDateStr": "Monday, December 28",
+    "time": "9:40 AM",
+    "type": "Wellbeing check",
+    "rawLocation": "Granskou Hall (2009 S Prairie Ave)",
+    "locationName": "Granskou Hall",
+    "address": "2009 S Prairie Ave",
+    "category": "Welfare & Well-being",
+    "description": "CSO and Student Affairs did a wellbeing check. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "eb395c757b03690e47d23efd13903acac",
+    "date": "2026-12-28",
+    "rawDateStr": "Monday, December 28",
+    "time": "11:45 AM",
+    "type": "Vehicle collision",
+    "rawLocation": "Nelson Service Center (2021 S Menlo Ave)",
+    "locationName": "Nelson Service Center",
+    "address": "2021 S Menlo Ave",
+    "category": "Traffic & Parking",
+    "description": "CSO investigated accident in lot. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
     "id": "e76a83e5841a8183e7d445cef57719653",
     "date": "2026-12-27",
     "rawDateStr": "Sunday, December 27",
@@ -53,7 +92,7 @@ export const FALLBACK_INCIDENTS: any[] = [
     "locationName": "Wagoner Hall",
     "address": "2300 S Grange Ave",
     "category": "Theft & Property Damage",
-    "description": "CSC found issue in building and contacted maintenance. An incident report was completed.",
+    "description": "CSO found issue in building and contacted maintenance. An incident report was completed.",
     "isNothingToReport": false
   },
   {
@@ -79,7 +118,7 @@ export const FALLBACK_INCIDENTS: any[] = [
     "locationName": "East Hall Dorm",
     "address": "2001 S. Summit Ave",
     "category": "Theft & Property Damage",
-    "description": "CSC found issue in building and contacted maintenance. An incident report was completed.",
+    "description": "CSO found issue in building and contacted maintenance. An incident report was completed.",
     "isNothingToReport": false
   },
   {
