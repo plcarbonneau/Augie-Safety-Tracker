@@ -44,6 +44,45 @@ export function getCategory(text: string): IncidentCategory {
 
 export const FALLBACK_INCIDENTS: any[] = [
   {
+    "id": "e7f3095bcb650db34cc80f070292ac73a",
+    "date": "2026-01-01",
+    "rawDateStr": "Friday, January 1",
+    "time": "2:45 AM",
+    "type": "Loud noise",
+    "rawLocation": "Wagoner Hall (2300 S Grange Ave)",
+    "locationName": "Wagoner Hall",
+    "address": "2300 S Grange Ave",
+    "category": "Disorderly & Suspicious",
+    "description": "CSO investigated noise in area. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e2a9c09af81c54a9573161730403cb9f7",
+    "date": "2026-12-31",
+    "rawDateStr": "Thursday, December 31",
+    "time": "5:00 PM",
+    "type": "Vandalism",
+    "rawLocation": "2008 S Grange Ave",
+    "locationName": "2008 S Grange Ave",
+    "address": "",
+    "category": "Theft & Property Damage",
+    "description": "CSO and SFPD investigated damage to vehicle. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e5924f3973ced0e5093404a3f47cc5eb6",
+    "date": "2026-12-30",
+    "rawDateStr": "Wednesday, December 30",
+    "time": "",
+    "type": "Nothing to report",
+    "rawLocation": "Campus-wide",
+    "locationName": "Campus-wide",
+    "address": "",
+    "category": "Nothing to Report",
+    "description": "Nothing to report.",
+    "isNothingToReport": true
+  },
+  {
     "id": "e1803671aeff9d3f9e1f4b555a4044a02",
     "date": "2026-12-29",
     "rawDateStr": "Tuesday, December 29",

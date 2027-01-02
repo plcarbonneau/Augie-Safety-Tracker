@@ -1,5 +1,31 @@
 [
   {
+    "id": "e2a9c09af81c54a9573161730403cb9f7",
+    "date": "2026-12-31",
+    "rawDateStr": "Thursday, December 31",
+    "time": "5:00 PM",
+    "type": "Vandalism",
+    "rawLocation": "2008 S Grange Ave",
+    "locationName": "2008 S Grange Ave",
+    "address": "",
+    "category": "Theft & Property Damage",
+    "description": "CSO and SFPD investigated damage to vehicle. An incident report was completed.",
+    "isNothingToReport": false
+  },
+  {
+    "id": "e5924f3973ced0e5093404a3f47cc5eb6",
+    "date": "2026-12-30",
+    "rawDateStr": "Wednesday, December 30",
+    "time": "",
+    "type": "Nothing to report",
+    "rawLocation": "Campus-wide",
+    "locationName": "Campus-wide",
+    "address": "",
+    "category": "Nothing to Report",
+    "description": "Nothing to report.",
+    "isNothingToReport": true
+  },
+  {
     "id": "e1803671aeff9d3f9e1f4b555a4044a02",
     "date": "2026-12-29",
     "rawDateStr": "Tuesday, December 29",

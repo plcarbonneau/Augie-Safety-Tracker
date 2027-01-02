@@ -1,0 +1,15 @@
+[
+  {
+    "id": "e7f3095bcb650db34cc80f070292ac73a",
+    "date": "2026-01-01",
+    "rawDateStr": "Friday, January 1",
+    "time": "2:45 AM",
+    "type": "Loud noise",
+    "rawLocation": "Wagoner Hall (2300 S Grange Ave)",
+    "locationName": "Wagoner Hall",
+    "address": "2300 S Grange Ave",
+    "category": "Disorderly & Suspicious",
+    "description": "CSO investigated noise in area. An incident report was completed.",
+    "isNothingToReport": false
+  }
+]
